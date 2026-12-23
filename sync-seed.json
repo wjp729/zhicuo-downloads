@@ -1,7 +1,7 @@
 {
-  "tunnel": "https://ac80lh-ip-117-43-137-178.tunnelmole.net",
+  "tunnel": "https://ric4sy-ip-117-43-137-178.tunnelmole.net",
   "backup_tunnel": "https://app.zhicuo.ccwu.cc",
   "backup": "",
   "note": "公开版运行时种子；tunnel=tunnelmole（非 CF，手机网络可达），backup_tunnel=app 隧道；不含 Tailscale（外网用户不可达）。由 keep_tm.py 换域名时自动更新。",
-  "updated": "2026-12-21"
+  "updated": "2026-12-24"
 }
