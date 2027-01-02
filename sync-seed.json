@@ -1,11 +1,11 @@
 {
-  "tunnel": "https://xnx1eh-ip-117-40-7-12-free.tunnelmole.net",
+  "tunnel": "https://qisojj-ip-117-40-7-12-free.tunnelmole.net",
   "tunnels": [
-    "https://xnx1eh-ip-117-40-7-12-free.tunnelmole.net",
-    "https://wbu9fz-ip-117-40-7-12-free.tunnelmole.net"
+    "https://qisojj-ip-117-40-7-12-free.tunnelmole.net",
+    "https://tsin42-ip-117-40-7-12-free.tunnelmole.net"
   ],
   "backup_tunnel": "https://app.zhicuo.ccwu.cc",
-  "backup": "https://wbu9fz-ip-117-40-7-12-free.tunnelmole.net",
+  "backup": "https://tsin42-ip-117-40-7-12-free.tunnelmole.net",
   "note": "公开版运行时种子；tunnels=tunnelmole 多条隧道（非 CF，手机网络可达），客户端会并发探测并自动切到还活着的地址。由 keep_tm.py 自动更新。",
   "updated": "2027-01-02"
 }
