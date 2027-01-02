@@ -1,11 +1,11 @@
 {
-  "tunnel": "https://qpspau-ip-111-76-230-87-free.tunnelmole.net",
+  "tunnel": "https://1fnkg9-ip-111-76-230-87-free.tunnelmole.net",
   "tunnels": [
-    "https://qpspau-ip-111-76-230-87-free.tunnelmole.net",
-    "https://80dea8-ip-111-76-230-87-free.tunnelmole.net"
+    "https://1fnkg9-ip-111-76-230-87-free.tunnelmole.net",
+    "https://7yyar2-ip-111-76-230-87-free.tunnelmole.net"
   ],
   "backup_tunnel": "https://app.zhicuo.ccwu.cc",
-  "backup": "https://80dea8-ip-111-76-230-87-free.tunnelmole.net",
+  "backup": "https://7yyar2-ip-111-76-230-87-free.tunnelmole.net",
   "note": "公开版运行时种子；tunnels=tunnelmole 多条隧道（非 CF，手机网络可达），客户端会并发探测并自动切到还活着的地址。由 keep_tm.py 自动更新。",
   "updated": "2027-01-02"
 }
